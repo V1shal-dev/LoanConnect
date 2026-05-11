@@ -340,8 +340,8 @@ Copyright (c) 2025 LoanConnect
 **Built with ❤️ by a Full-Stack Engineer**
 
 - 🐙 GitHub: [@V1shal-dev](https://github.com/V1shal-dev)
-- 📧 Email: [vishalpatil5666@gmail.com](mailto:vishalpatil5666@gmail.com)
-- 💼 LinkedIn: *add your LinkedIn profile here*
+- 📧 Email: [patilvishal9446@gmail.com](mailto:patilvishal9446@gmail.com)
+- 💼 LinkedIn: *https://www.linkedin.com/in/vishal-patil-871744318*
 
 ---
 
