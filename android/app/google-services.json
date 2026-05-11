@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "867959110815",
+    "project_id": "tele-crm-aaa57",
+    "storage_bucket": "tele-crm-aaa57.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:867959110815:android:1b9d9f1cda5ac1aa39b6aa",
+        "android_client_info": {
+          "package_name": "com.example.loanconnect"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBZbXO0olLCxNo1y9eTusOLwHDQwyS2-eA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
